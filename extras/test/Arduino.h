@@ -15,6 +15,7 @@ inline uint32_t millis() { return g_us / 1000; }
 class Print {
 public:
   virtual size_t write(uint8_t) = 0;
+  virtual size_t write(const uint8_t *b, size_t n) { size_t k=0; while (n--) k += write(*b++); return k; }
   virtual int availableForWrite() { return 0; }
   size_t print(const char *s) { size_t n=0; while (*s) n += write(*s++); return n; }
   size_t print(const __FlashStringHelper *s) { return print((const char*)s); }
