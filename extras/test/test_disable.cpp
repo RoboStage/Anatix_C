@@ -16,5 +16,15 @@ int main() {
   ANX_SECTION_BEGIN("y");
   ANX_SECTION_END("y");
   ANX_LOG("z");
+  ANX_PUT("k", 1.5);
+  ANX_SESSION_START("s");
+  ANX_SESSION_END(ANX_RESULT_SUCCESS);
+  ANX_INFO("i"); ANX_WARNING("w"); ANX_ERROR("e"); ANX_DECISION("d");
+  ANX_ACTION("a"); ANX_SUCCESS("s"); ANX_MARKER("m");
+  ANX_EVENT_LEVEL(ANX_LEVEL_ACTION, "n", 2);
+  ANX_DECLARE("k", "K", "u", "g");
+  ANX_DECLARE_BOOL("b", "B", "g");
+  ANX_DECLARE_TEXT("t", "T", "g");
+  ANX_META("codeVersion", "v1");
   return 0;
 }
