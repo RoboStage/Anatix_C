@@ -1,5 +1,9 @@
 # Protocolo Anatix — versão 1
 
+> A partir da biblioteca 0.2.0 o robô também fala o **Anatix Telemetry Protocol (ATP 1.0)**,
+> em JSON, com sessões, schema, eventos com nível e saúde da conexão: veja [ATP.md](ATP.md).
+> Este protocolo continua suportado: o robô usa o v1 sempre que o computador envia `ANX PING`.
+
 Comunicação serial em texto (ASCII), uma mensagem por linha, terminada em `\n`.
 Taxa recomendada: 115200 baud (precisa ser igual dos dois lados).
 
